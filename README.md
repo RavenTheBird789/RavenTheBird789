@@ -22,6 +22,7 @@ Data Manipulation & Visualization
 * Python
 * SQL
 * MATLAB
+* Microsoft Excel
 
 My Tools:
 * IDE: Visual Studio Code (VS Code)
