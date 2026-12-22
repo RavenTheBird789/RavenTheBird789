@@ -15,6 +15,7 @@ Front End
 Back End & Scripting
 * Python
 * Bash
+* PowerShell
 * REST APIs
 * JSON
 
